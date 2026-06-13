@@ -1,0 +1,3 @@
+# pyrefly 타입 체커가 우리 가상환경(.venv)의 패키지를 찾도록 알려준다.
+# 이 인터프리터의 site-packages에서 numpy, sentence_transformers 등을 인식한다.
+python-interpreter = "/Users/junha/Desktop/RAGAI/.venv/bin/python"

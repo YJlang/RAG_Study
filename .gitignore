@@ -1,0 +1,21 @@
+# --- 비밀 정보 (절대 커밋 금지) ---
+.env
+
+# --- 파이썬 가상환경 ---
+.venv/
+venv/
+
+# --- 파이썬 캐시/빌드 ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# --- RAG 색인 결과 (indexing.py로 재생성 가능) ---
+store/
+
+# --- 에디터/OS ---
+.DS_Store
+.vscode/
+.idea/
